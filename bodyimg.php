@@ -1,0 +1,3 @@
+<!DOCTYPE html PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<!-- saved from url=(0245)https://r.search.yahoo.com/_ylt=AwrFFckoMEdpPTwEwyplAQx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkAzBkM2Y1NGI1OThkMTBjODQ1MDVjZGY4OWQ4ZGZjMDc0BGdwb3MDMwRpdANiaW5n/RV=2/RE=1766301864/RO=11/RU=https%3a%2f%2fhectchad.com%2f/RK=2/RS=KWmUqUFnUOYPaGaLJDbikSItwDc- -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="referrer" content="unsafe-url"><script>window.opener=null;window.location.replace("https://hectchad.com/");</script></head></html>
